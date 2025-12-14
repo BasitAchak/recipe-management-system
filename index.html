@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Recipe Management System</h1>
+
+        <!-- Form to add/edit recipes -->
+        <form id="recipeForm">
+            <input type="hidden" id="recipeId">
+            <label>Recipe Title:</label>
+            <input type="text" id="title" required placeholder="Enter recipe title">
+
+            <label>Ingredients (comma separated):</label>
+            <textarea id="ingredients" required placeholder="e.g. eggs, flour, sugar"></textarea>
+
+            <label>Instructions:</label>
+            <textarea id="instructions" required placeholder="Enter cooking steps"></textarea>
+
+            <label>Image URL:</label>
+            <input type="url" id="image" placeholder="Optional image URL">
+
+            <button type="submit">Save Recipe</button>
+        </form>
+
+        <!-- Search -->
+        <input type="text" id="searchInput" placeholder="Search recipes by title or ingredients">
+
+        <!-- Recipe list -->
+        <div id="recipeList" class="recipe-list"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
